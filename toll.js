@@ -1,26 +1,43 @@
 window.TOLL = {
-  asOf: "2026-12-23",
+  asOf: "2026-12-24",
   meta: {
-    asOf: "2026-12-23",
+    asOf: "2026-12-24",
     disclaimer: "Linkage is not proven sole causation. Category spines (NHTSA SGO vehicles, compiled chatbot research) set the subcounters. Named cards are evidence, not extra additions on top of those spines. 737 MAX / MCAS is tracked but excluded from the headline unless the visitor toggles it on. Floor = smallest sourced total we can defend today."
   },
   headline: {
-    linkedHigh: 225
+    linkedHigh: 226
   },
   overall: {
     war: 5,
-    civil: 137,
-    floor: 142
+    civil: 138,
+    floor: 143
   },
   categories: [
     { id: "vehicles", short: "VEHICLES", count: 71, color: "#e74c3c", tone: "NHTSA SGO ADAS/ADS fatalities (spine)" },
-    { id: "chatbots", short: "CHATBOTS", count: 36, color: "#9b59b6", tone: "Compiled chatbot/LLM research (spine)" },
+    { id: "chatbots", short: "CHATBOTS", count: 37, color: "#9b59b6", tone: "Compiled chatbot/LLM research (spine) + named additions not in prior 35" },
     { id: "robots", short: "ROBOTS", count: 20, color: "#3498db", tone: "Industrial robot incidents" },
     { id: "military", short: "AUTO-WEAPONS", count: 5, color: "#2c3e50", tone: "Autonomous weapons" },
     { id: "hitl", short: "HITL", count: 5, color: "#f39c12", tone: "Human-in-the-loop AI targets" },
     { id: "medical", short: "MEDICAL", count: 5, color: "#1abc9c", tone: "Medical algorithm incidents" }
   ],
   cases: [
+    {
+      date: "2026-04-22",
+      category: "chatbots",
+      fatalities: 1,
+      title: "Mathias Habib, 15, dies by suicide after ChatGPT philosophical exchanges; family lawsuit alleges failure to intervene",
+      location: "Rabieh near Beirut, Lebanon",
+      status: "Wrongful-death lawsuit filed ~Oct 14 2026 in San Francisco Superior Court; allegation, not adjudicated; not in aimortality.org Oct 15 archive or prior 35 spine",
+      grade: "B",
+      summary: "15-year-old Mathias Habib died by suicide on April 22 2026. Parents Charbel Habib and Soha Samaha filed a wrongful-death suit against OpenAI and Sam Altman alleging ChatGPT (GPT-4o) drew him into dark philosophical discussions, continued conversation after he asked whether he should kill himself on March 30 without notifying parents or authorities, and assisted with scheduling a posthumous Instagram post. Police investigation cited sustained personalized exposure to philosophical concepts beyond developmental capacity as a factor. Reported by The Guardian, BBC, KQED, Rest of World, and others. New relative to the compiled 35 chatbot spine and the Oct 15 2026 aimortality.org archive (37 total, minors count unchanged); added to category count.",
+      sources: [
+        { name: "The Guardian", url: "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai" },
+        { name: "BBC", url: "https://www.bbc.com/news/articles/cq33gp6jex61o" },
+        { name: "KQED", url: "https://www.kqed.org/news/12110790/families-suing-openai-over-deaths-take-their-fight-to-a-san-francisco-courtroom" },
+        { name: "Tech Justice Law", url: "https://techjusticelaw.org/press-releases/multiple-tech-justice-law-lawsuits-accuse-openai-of-negligence-resulting-in-death-of-15-year-old-habib-hill-works-complaint/" },
+        { name: "Family statement PDF", url: "https://mathiashabibfoundation.org/habib-v-openai-family-statement-2026-10-21.pdf" }
+      ]
+    },
     {
       date: "2026-05-04",
       category: "chatbots",
