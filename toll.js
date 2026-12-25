@@ -1,26 +1,41 @@
 window.TOLL = {
-  asOf: "2026-12-24",
+  asOf: "2026-12-25",
   meta: {
-    asOf: "2026-12-24",
+    asOf: "2026-12-25",
     disclaimer: "Linkage is not proven sole causation. Category spines (NHTSA SGO vehicles, compiled chatbot research) set the subcounters. Named cards are evidence, not extra additions on top of those spines. 737 MAX / MCAS is tracked but excluded from the headline unless the visitor toggles it on. Floor = smallest sourced total we can defend today."
   },
   headline: {
-    linkedHigh: 226
+    linkedHigh: 227
   },
   overall: {
     war: 5,
-    civil: 138,
-    floor: 143
+    civil: 139,
+    floor: 144
   },
   categories: [
     { id: "vehicles", short: "VEHICLES", count: 71, color: "#e74c3c", tone: "NHTSA SGO ADAS/ADS fatalities (spine)" },
     { id: "chatbots", short: "CHATBOTS", count: 37, color: "#9b59b6", tone: "Compiled chatbot/LLM research (spine) + named additions not in prior 35" },
-    { id: "robots", short: "ROBOTS", count: 20, color: "#3498db", tone: "Industrial robot incidents" },
+    { id: "robots", short: "ROBOTS", count: 21, color: "#3498db", tone: "Industrial robot incidents" },
     { id: "military", short: "AUTO-WEAPONS", count: 5, color: "#2c3e50", tone: "Autonomous weapons" },
     { id: "hitl", short: "HITL", count: 5, color: "#f39c12", tone: "Human-in-the-loop AI targets" },
     { id: "medical", short: "MEDICAL", count: 5, color: "#1abc9c", tone: "Medical algorithm incidents" }
   ],
   cases: [
+    {
+      date: "2026-12-22",
+      category: "robots",
+      fatalities: 1,
+      title: "Havaldar Lalji, 30, killed by welding robot while cleaning at Pitti Engineering plant",
+      location: "Limbejalgaon near Waluj, Chhatrapati Sambhajinagar, Maharashtra, India",
+      status: "Reported by local media Dec 23-25 2026; police investigation ongoing; workers protested alleging concealment; new relative to prior industrial robot incidents spine",
+      grade: "B",
+      summary: "30-year-old contract worker Havaldar Lalji (also reported as Lalji Kanojia), native of Sultanpur, Uttar Pradesh, died on December 22 2026 after being struck by an operational automatic welding robot while cleaning in the robotic section of Pitti Engineering Limited's plant near Waluj. He sustained severe head injuries and was declared dead at hospital. Around 250-300 workers staged a protest the following day alleging management concealed the death. Reported by Free Press Journal, Pudhari, and other Marathi outlets. New industrial robot fatality not inside prior aggregate spine; added to category count.",
+      sources: [
+        { name: "Free Press Journal", url: "https://www.freepressjournal.in/pune/video-worker-dies-after-being-hit-by-robot-at-pitti-engineering-factory-in-chhatrapati-sambhajinagar" },
+        { name: "Pudhari", url: "https://pudhari.news/maharashtra/marathwada/chhatrapati-sambhajinagar/welding-robot-four-foot-welding-robot-claims-a-human-life-np88" },
+        { name: "RoboIncidents", url: "https://roboincidents.com/years/2026/" }
+      ]
+    },
     {
       date: "2026-04-22",
       category: "chatbots",
